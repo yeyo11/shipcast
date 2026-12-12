@@ -14,7 +14,7 @@
     "test": "node --test \"test/**/*.test.ts\""
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.5.0",
     "@shipcast/schema": "workspace:*",
     "zod": "^4.6.7"
   },
