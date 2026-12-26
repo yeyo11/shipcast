@@ -21,10 +21,10 @@
     "pwa:assets": "tsx --tsconfig apps/web/tsconfig.json apps/web/scripts/pwa-assets.tsx"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.20",
-    "@types/node": "^24.19.2",
-    "dependency-cruiser": "^18.7.0",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "@swc/core": "^1.16.32",
+    "@types/node": "^26.6.12",
+    "dependency-cruiser": "^18.9.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
   }
 }
